@@ -1,0 +1,112 @@
+{
+  "model_name": "gemini-3.5-flash-lite",
+  "model_output_probability": 0.968069,
+  "predicted_class": 1,
+  "classification_threshold": 0.5,
+  "global_top_features": [
+    {
+      "feature": "cat__ST_Slope_Up",
+      "mean_absolute_shap": 0.0821150647490523
+    },
+    {
+      "feature": "cat__ST_Slope_Flat",
+      "mean_absolute_shap": 0.0644202025856174
+    },
+    {
+      "feature": "num__FastingBS",
+      "mean_absolute_shap": 0.0608785960542019
+    },
+    {
+      "feature": "cat__ChestPainType_ASY",
+      "mean_absolute_shap": 0.0555190941397077
+    },
+    {
+      "feature": "num__Oldpeak",
+      "mean_absolute_shap": 0.0299208005021642
+    },
+    {
+      "feature": "cat__ExerciseAngina_N",
+      "mean_absolute_shap": 0.0283060798383585
+    },
+    {
+      "feature": "cat__Sex_F",
+      "mean_absolute_shap": 0.0272212516922559
+    },
+    {
+      "feature": "num__Cholesterol",
+      "mean_absolute_shap": 0.0260263504710395
+    },
+    {
+      "feature": "num__RestingBP",
+      "mean_absolute_shap": 0.0239378904221495
+    },
+    {
+      "feature": "cat__ChestPainType_ATA",
+      "mean_absolute_shap": 0.0237409094597844
+    }
+  ],
+  "individual_sample_shap_features": [
+    {
+      "feature": "cat__ST_Slope_Up",
+      "feature_value": 0.0,
+      "shap_value": 0.118821139673545,
+      "absolute_shap": 0.118821139673545
+    },
+    {
+      "feature": "cat__ST_Slope_Flat",
+      "feature_value": 1.0,
+      "shap_value": 0.0672797549339064,
+      "absolute_shap": 0.0672797549339064
+    },
+    {
+      "feature": "num__Cholesterol",
+      "feature_value": -1.831851,
+      "shap_value": 0.0561581479053394,
+      "absolute_shap": 0.0561581479053394
+    },
+    {
+      "feature": "cat__ChestPainType_ASY",
+      "feature_value": 1.0,
+      "shap_value": 0.0457131254747356,
+      "absolute_shap": 0.0457131254747356
+    },
+    {
+      "feature": "cat__ExerciseAngina_N",
+      "feature_value": 0.0,
+      "shap_value": 0.0315136054709344,
+      "absolute_shap": 0.0315136054709344
+    },
+    {
+      "feature": "num__Oldpeak",
+      "feature_value": 0.5713675,
+      "shap_value": 0.018318308873188,
+      "absolute_shap": 0.018318308873188
+    },
+    {
+      "feature": "cat__Sex_F",
+      "feature_value": 0.0,
+      "shap_value": 0.015866102543876,
+      "absolute_shap": 0.015866102543876
+    },
+    {
+      "feature": "num__Age",
+      "feature_value": -0.83570856,
+      "shap_value": 0.0154449816069086,
+      "absolute_shap": 0.0154449816069086
+    },
+    {
+      "feature": "num__MaxHR",
+      "feature_value": -0.89066947,
+      "shap_value": 0.0153899737195117,
+      "absolute_shap": 0.0153899737195117
+    },
+    {
+      "feature": "cat__ChestPainType_ATA",
+      "feature_value": 0.0,
+      "shap_value": 0.0141211994819844,
+      "absolute_shap": 0.0141211994819844
+    }
+  ],
+  "generated_explanation": "### 1. Model Prediction\n\nThe model evaluates health data to predict whether a case falls under the **HeartDisease** target label (Class 1). Based on the analysis, the model generated an output probability of approximately **0.968** (or 96.8%). \n\nBecause the classification threshold is set at 0.5, this probability exceeds the threshold and results in a **predicted class of 1**. \n\n*Please note: This probability reflects the model's output score based on research data, not a confirmed medical diagnosis or a clinically validated personal risk estimate.*\n\n---\n\n### 2. Important Features for This Sample\n\nTo understand how the model reached this conclusion for this specific sample, we look at individual SHAP values. These values show which factors pushed the model's score higher or lower:\n\n* **`cat__ST_Slope_Up` (Value: 0.0):** This feature has a positive SHAP value of about **+0.119**, pushing the model's output higher.\n* **`cat__ST_Slope_Flat` (Value: 1.0):** This feature has a positive SHAP value of about **+0.067**, which also pushes the model's output higher.\n* **`num__Cholesterol` (Value: -1.832):** This feature has a positive SHAP value of about **+0.056**, pushing the model output higher.\n* **`cat__ChestPainType_ASY` (Value: 1.0):** This feature has a positive SHAP value of about **+0.046**, pushing the output higher.\n* **`cat__ExerciseAngina_N` (Value: 0.0):** This feature has a positive SHAP value of about **+0.032**, pushing the output higher.\n\nIn this specific example, all the top listed features carry positive SHAP values, meaning each of them contributed to pushing the model's final output probability higher relative to the baseline.\n\n---\n\n### 3. Overall Important Features\n\nLooking broadly across the entire project (independent of this single sample), the global feature importance ranks which data points the model relies on most overall. The top features across the dataset include:\n\n1. `cat__ST_Slope_Up` (highest overall importance)\n2. `cat__ST_Slope_Flat`\n3. `num__FastingBS`\n4. `cat__ChestPainType_ASY`\n5. `num__Oldpeak`\n6. `cat__ExerciseAngina_N`\n7. `cat__Sex_F`\n8. `num__Cholesterol`\n9. `num__RestingBP`\n10. `cat__ChestPainType_ATA`\n\nThese features have the highest average impact on the model's decisions across all simulated data.\n\n---\n\n### 4. How to Interpret the Results\n\nWhen reviewing the data values for this sample, keep in mind how the system processes information:\n* **Numerical values** (such as cholesterol, age, or maximum heart rate) may be standardized (scaled into mathematical representations rather than raw clinical units).\n* **Categorical values** (such as chest pain type or ST slope) may be one-hot encoded (split into separate true/false binary columns).\n\nBecause of this processing, the numbers seen in the sample breakdown must not be presented as original clinical measurements.\n\n---\n\n### 5. Limitations\n\nIt is important to keep the scope of this tool in mind:\n* This project is a **research demonstration** using artificial neural networks trained via simulated federated learning (using FedAvg), and it is not a clinically validated diagnostic tool.\n* The model's output probability is not necessarily a calibrated medical risk estimate.\n* SHAP contributions describe how the model behaves and highlight mathematical patterns; they **do not prove medical causation**.\n* The project simulates federated clients locally, but using FedAvg alone does not guarantee absolute privacy.",
+  "disclaimer": "Research demonstration only. This output is not a medical diagnosis or a clinically validated risk estimate."
+}

@@ -1,0 +1,62 @@
+### 1. Model Prediction
+
+The model evaluates health data to predict whether a case falls under the **HeartDisease** target label (Class 1). Based on the analysis, the model generated an output probability of approximately **0.968** (or 96.8%). 
+
+Because the classification threshold is set at 0.5, this probability exceeds the threshold and results in a **predicted class of 1**. 
+
+*Please note: This probability reflects the model's output score based on research data, not a confirmed medical diagnosis or a clinically validated personal risk estimate.*
+
+---
+
+### 2. Important Features for This Sample
+
+To understand how the model reached this conclusion for this specific sample, we look at individual SHAP values. These values show which factors pushed the model's score higher or lower:
+
+* **`cat__ST_Slope_Up` (Value: 0.0):** This feature has a positive SHAP value of about **+0.119**, pushing the model's output higher.
+* **`cat__ST_Slope_Flat` (Value: 1.0):** This feature has a positive SHAP value of about **+0.067**, which also pushes the model's output higher.
+* **`num__Cholesterol` (Value: -1.832):** This feature has a positive SHAP value of about **+0.056**, pushing the model output higher.
+* **`cat__ChestPainType_ASY` (Value: 1.0):** This feature has a positive SHAP value of about **+0.046**, pushing the output higher.
+* **`cat__ExerciseAngina_N` (Value: 0.0):** This feature has a positive SHAP value of about **+0.032**, pushing the output higher.
+
+In this specific example, all the top listed features carry positive SHAP values, meaning each of them contributed to pushing the model's final output probability higher relative to the baseline.
+
+---
+
+### 3. Overall Important Features
+
+Looking broadly across the entire project (independent of this single sample), the global feature importance ranks which data points the model relies on most overall. The top features across the dataset include:
+
+1. `cat__ST_Slope_Up` (highest overall importance)
+2. `cat__ST_Slope_Flat`
+3. `num__FastingBS`
+4. `cat__ChestPainType_ASY`
+5. `num__Oldpeak`
+6. `cat__ExerciseAngina_N`
+7. `cat__Sex_F`
+8. `num__Cholesterol`
+9. `num__RestingBP`
+10. `cat__ChestPainType_ATA`
+
+These features have the highest average impact on the model's decisions across all simulated data.
+
+---
+
+### 4. How to Interpret the Results
+
+When reviewing the data values for this sample, keep in mind how the system processes information:
+* **Numerical values** (such as cholesterol, age, or maximum heart rate) may be standardized (scaled into mathematical representations rather than raw clinical units).
+* **Categorical values** (such as chest pain type or ST slope) may be one-hot encoded (split into separate true/false binary columns).
+
+Because of this processing, the numbers seen in the sample breakdown must not be presented as original clinical measurements.
+
+---
+
+### 5. Limitations
+
+It is important to keep the scope of this tool in mind:
+* This project is a **research demonstration** using artificial neural networks trained via simulated federated learning (using FedAvg), and it is not a clinically validated diagnostic tool.
+* The model's output probability is not necessarily a calibrated medical risk estimate.
+* SHAP contributions describe how the model behaves and highlight mathematical patterns; they **do not prove medical causation**.
+* The project simulates federated clients locally, but using FedAvg alone does not guarantee absolute privacy.
+
+Research demonstration only. This output is not a medical diagnosis or a clinically validated risk estimate.

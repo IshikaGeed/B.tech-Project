@@ -1,0 +1,44 @@
+# Environment and Secrets
+.env
+*.env
+*.pem
+*.key
+
+# Python Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache and Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Raw Sensitive Patient Datasets (Prevent Data Leaks)
+Backend/Data/raw/*.csv
+
+# Trained Model Binaries (Large Files & Local Checkpoints)
+*.keras
+*.joblib
+*.h5
+*.pkl
+
+# Node / Frontend Artifacts
+node_modules/
+Frontend/dist/
+Frontend/build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE and Operating System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

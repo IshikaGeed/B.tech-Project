@@ -1,0 +1,20 @@
+{
+    "algorithm": "FedAvg",
+    "model": "ANN",
+    "clients": 3,
+    "rounds": 20,
+    "local_epochs": 3,
+    "batch_size": 32,
+    "client_sizes": [
+        208,
+        208,
+        207
+    ],
+    "random_state": 42,
+    "best_round": 14,
+    "best_validation_auc": 0.9321311712265015,
+    "best_validation_accuracy": 0.8468468189239502,
+    "best_validation_loss": 0.33495739102363586,
+    "best_model_path": "C:\\Users\\VICTUS\\OneDrive\\Desktop\\B.tech Project\\Backend\\outputs\\models\\best_global_fl_model.keras",
+    "final_model_path": "C:\\Users\\VICTUS\\OneDrive\\Desktop\\B.tech Project\\Backend\\outputs\\models\\global_fl_model.keras"
+}

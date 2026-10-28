@@ -1,0 +1,251 @@
+{
+    "model": "ANN + FedAvg",
+    "explainer": "SHAP KernelExplainer",
+    "explained_test_samples": 30,
+    "background_samples": 30,
+    "output_interpretation": "SHAP values explain contributions to the model's predicted probability output. They do not establish medical causation.",
+    "predictions": [
+        {
+            "test_sample": 0,
+            "actual_label": 1,
+            "predicted_probability": 0.9680690765380859,
+            "predicted_label": 1
+        },
+        {
+            "test_sample": 1,
+            "actual_label": 1,
+            "predicted_probability": 0.21789008378982544,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 2,
+            "actual_label": 1,
+            "predicted_probability": 0.9330109357833862,
+            "predicted_label": 1
+        },
+        {
+            "test_sample": 3,
+            "actual_label": 1,
+            "predicted_probability": 0.4704534411430359,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 4,
+            "actual_label": 0,
+            "predicted_probability": 0.14887037873268127,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 5,
+            "actual_label": 0,
+            "predicted_probability": 0.4338703751564026,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 6,
+            "actual_label": 0,
+            "predicted_probability": 0.024250207468867302,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 7,
+            "actual_label": 1,
+            "predicted_probability": 0.7278001308441162,
+            "predicted_label": 1
+        },
+        {
+            "test_sample": 8,
+            "actual_label": 0,
+            "predicted_probability": 0.051969826221466064,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 9,
+            "actual_label": 1,
+            "predicted_probability": 0.9568178057670593,
+            "predicted_label": 1
+        },
+        {
+            "test_sample": 10,
+            "actual_label": 1,
+            "predicted_probability": 0.8772587776184082,
+            "predicted_label": 1
+        },
+        {
+            "test_sample": 11,
+            "actual_label": 0,
+            "predicted_probability": 0.005637670401483774,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 12,
+            "actual_label": 0,
+            "predicted_probability": 0.007100484799593687,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 13,
+            "actual_label": 0,
+            "predicted_probability": 0.016213560476899147,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 14,
+            "actual_label": 0,
+            "predicted_probability": 0.060904547572135925,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 15,
+            "actual_label": 1,
+            "predicted_probability": 0.982248067855835,
+            "predicted_label": 1
+        },
+        {
+            "test_sample": 16,
+            "actual_label": 0,
+            "predicted_probability": 0.010415631346404552,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 17,
+            "actual_label": 1,
+            "predicted_probability": 0.7316576242446899,
+            "predicted_label": 1
+        },
+        {
+            "test_sample": 18,
+            "actual_label": 0,
+            "predicted_probability": 0.07107371836900711,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 19,
+            "actual_label": 1,
+            "predicted_probability": 0.9429110884666443,
+            "predicted_label": 1
+        },
+        {
+            "test_sample": 20,
+            "actual_label": 0,
+            "predicted_probability": 0.12286747992038727,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 21,
+            "actual_label": 1,
+            "predicted_probability": 0.8467618823051453,
+            "predicted_label": 1
+        },
+        {
+            "test_sample": 22,
+            "actual_label": 0,
+            "predicted_probability": 0.06034798547625542,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 23,
+            "actual_label": 0,
+            "predicted_probability": 0.04105497524142265,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 24,
+            "actual_label": 1,
+            "predicted_probability": 0.9165529608726501,
+            "predicted_label": 1
+        },
+        {
+            "test_sample": 25,
+            "actual_label": 1,
+            "predicted_probability": 0.9925695061683655,
+            "predicted_label": 1
+        },
+        {
+            "test_sample": 26,
+            "actual_label": 0,
+            "predicted_probability": 0.011371242813766003,
+            "predicted_label": 0
+        },
+        {
+            "test_sample": 27,
+            "actual_label": 1,
+            "predicted_probability": 0.9424627423286438,
+            "predicted_label": 1
+        },
+        {
+            "test_sample": 28,
+            "actual_label": 1,
+            "predicted_probability": 0.9949302673339844,
+            "predicted_label": 1
+        },
+        {
+            "test_sample": 29,
+            "actual_label": 0,
+            "predicted_probability": 0.009604175575077534,
+            "predicted_label": 0
+        }
+    ],
+    "top_features": [
+        {
+            "feature": "cat__ST_Slope_Up",
+            "mean_absolute_shap": 0.08211506474905238
+        },
+        {
+            "feature": "cat__ST_Slope_Flat",
+            "mean_absolute_shap": 0.06442020258561744
+        },
+        {
+            "feature": "num__FastingBS",
+            "mean_absolute_shap": 0.06087859605420195
+        },
+        {
+            "feature": "cat__ChestPainType_ASY",
+            "mean_absolute_shap": 0.05551909413970772
+        },
+        {
+            "feature": "num__Oldpeak",
+            "mean_absolute_shap": 0.029920800502164294
+        },
+        {
+            "feature": "cat__ExerciseAngina_N",
+            "mean_absolute_shap": 0.028306079838358585
+        },
+        {
+            "feature": "cat__Sex_F",
+            "mean_absolute_shap": 0.02722125169225596
+        },
+        {
+            "feature": "num__Cholesterol",
+            "mean_absolute_shap": 0.026026350471039517
+        },
+        {
+            "feature": "num__RestingBP",
+            "mean_absolute_shap": 0.023937890422149548
+        },
+        {
+            "feature": "cat__ChestPainType_ATA",
+            "mean_absolute_shap": 0.023740909459784496
+        },
+        {
+            "feature": "cat__ChestPainType_NAP",
+            "mean_absolute_shap": 0.020471952137424865
+        },
+        {
+            "feature": "num__MaxHR",
+            "mean_absolute_shap": 0.019839233272825687
+        },
+        {
+            "feature": "num__Age",
+            "mean_absolute_shap": 0.015958481809852244
+        },
+        {
+            "feature": "cat__Sex_M",
+            "mean_absolute_shap": 0.010737450321471217
+        },
+        {
+            "feature": "cat__ExerciseAngina_Y",
+            "mean_absolute_shap": 0.009287685561127846
+        }
+    ]
+}
